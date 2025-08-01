@@ -1,0 +1,5 @@
+DIR:/root
+DIR:/root/fil1
+DIR:/root/fol2
+FILE:/root/files.txt
+FILE:/root/file2.txt
